@@ -6,7 +6,7 @@ Cuttlefish is a project maintained by the Chair of Systems Design at ETH Zürich
 
 
 
-Cuttlefish heavily builts on the JUNG library also hosted on SourceForge: 
+Cuttlefish heavily builts on the JUNG library: 
 [Java Universal Network/Graph Framework](http://jung.sourceforge.net/)
 
 
