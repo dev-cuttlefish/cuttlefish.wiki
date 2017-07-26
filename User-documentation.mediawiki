@@ -15,9 +15,9 @@ Cuttlefish input/output:
 
 Cuttlefish plugins for Gephi:
 
-* [[CXF Exporter:]] This plugins allows you to export a Gephi network to the cxf file format.
-* [[Tikz Exporter:]] Now you can export Gephi's network to Tikz as well.
-* [[ARF Layout:]] The ARF layout plugin for Gephi.
+* [[CXF Exporter]]: This plugins allows you to export a Gephi network to the cxf file format.
+* [[Tikz Exporter]]: Now you can export Gephi's network to Tikz as well.
+* [[ARF Layout]]: The ARF layout plugin for Gephi.
 
 =Documentation of third-party libraries=
 
