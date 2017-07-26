@@ -4,7 +4,7 @@ To install the plugin you need to download the [http://sourceforge.net/projects/
 
 ==Using the Tikz Exporter plugin==
 
-Using the Tikz Exporter plugin you can export a Gephi network to Tikz. You can manually adjust the Tikz output to your needs and compile it to pdf using a tikz to pdf compiler, e.g. pdflatex. For more details on compiling the Tikz output, read the tutorial on [[Tikz_HowTo | How to compile Tikz to Pdf]].
+Using the Tikz Exporter plugin you can export a Gephi network to Tikz. You can manually adjust the Tikz output to your needs and compile it to pdf using a tikz to pdf compiler, e.g. pdflatex. For more details on compiling the Tikz output, read the tutorial on [[Tikz HowTo | How to compile Tikz to Pdf]].
 
 To export a network to Tikz, choose the Export to SVG/PDF/PNG options from the file menu; see the first screenshot below. Specify where the network should be exported and select the Tikz files from the file type drop down box. Click on 'Save' to export the network to Tikz. Additionally, you can adjust some of the plugins parameters. You can change them by clicking on the 'Options' button before clickling on the 'Save' button'. A window with the following options appears:
 
