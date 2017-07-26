@@ -18,11 +18,20 @@ You can also adjust the folloing parameters:
 * Edge scaling factor - similarly, you can adjust the width of the edges.
 * Coordinates scaling factor - finally, you can adjust the coordinates of the nodes. This option should be used when the nodes appear too close or too far from each other.
 
-<gallery widths=350px heights=220px perrow=3 caption="Exporting to Tikz">
-File:Gephi_tikz_menu.png|Exporting to graph file...
-File:Gephi_tikz_file.png|Saving to a file...
-File:Gephi_tikz_options.png|Export options
-</gallery>
+Exporting to Tikz:
+
+[[File:Gephi_tikz_menu.png|Exporting to graph file...]]
+
+Exporting to graph file...
+
+[[File:Gephi_tikz_file.png|Saving to a file...]]
+
+Saving to a file...
+
+[[File:Gephi_tikz_options.png|Export options]]
+
+Export options
+
 
 ==Known problems==
 
