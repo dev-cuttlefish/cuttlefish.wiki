@@ -23,7 +23,7 @@ For users:
 
 * [[User documentation]]: Tutorials, instructions, and FAQs about how to install and use Cuttlefish.
 
-* [[ARF layout]]: Theoretical details about the ARF layout algorithm implemented in Cuttlefish
+* [[ARF Layout]]: Theoretical details about the ARF layout algorithm implemented in Cuttlefish
 
 * [[Wiki guidelines]]
 
