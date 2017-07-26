@@ -43,7 +43,7 @@ Sample edge:
 <blockquote>edge: (777, 3) weight{0.001} color{0.4,0.1,0} width{4}</blockquote>
 
 
-Some example files:
+FIX: Some example files:
 [http://cuttlefish.svn.sourceforge.net/viewvc/cuttlefish/src/ch/ethz/sg/cuttlefish/examples/testGraph1.cxf testGraph1.cxf]
 [http://cuttlefish.svn.sourceforge.net/viewvc/cuttlefish/src/ch/ethz/sg/cuttlefish/examples/BA2.cxf BA2.cxf]
 
