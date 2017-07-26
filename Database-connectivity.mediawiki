@@ -127,7 +127,7 @@ To explore a network, you first need to open a subset of the network. You can ei
 
 ===Explore network===
 
-[[File:db_explore_network.png|right|300px|Explore a network]]
+[[figures/Db_explore_network.png|right|300px|Explore a network]]
 You can explore a network by clicking on the 'Explore network'. A new window appears requesting for details about which part of the network should be visualized, see the screenshot to the right. To select a subset of the network, you can specify filters for nodes and links. Filters are predicates on the attributes of the nodes/links. For instance, to select only links with weight less than 10, you can add the predicate 'weight < 0.5'. 
 
 At any point, the filters can be removed by clicking on the 'Clear' button.
@@ -137,7 +137,7 @@ The selected number of nodes and links is displayed at the bottom of the window.
 
 ===Explore node===
 
-[[File:db_explore_node.png|right|220px|Explore the neighborhood of a node]]
+[[figures/Db_explore_node.png|right|220px|Explore the neighborhood of a node]]
 To explore the neighborhood of a node, you can click on the 'Explore node' button, where you can enter the id of the node that you like to explore and a distance. Then, all nodes at the specified distance from the source node are selected. Cuttlefish counts the number of selected nodes and links and displays this information at the bottom of the window. 
 
 Note that by default Cuttlefish looks at the outgoing edges of the source node. To consider also the incoming edges, you need to mark the ignore direction check box.
@@ -146,7 +146,7 @@ Note that by default Cuttlefish looks at the outgoing edges of the source node. 
 ==The explore network toolbar==
 
 The explore network toolbar always appears when you are exploring a network, the toolbar is similar when you explore a database network or a cxf network. The only difference is that when you explore a cxf network, there isn't a drop down menu for selecting the network, because only databases may have several networks for exploring.
-[[File:db_menu.png|center|700px|Explore toolbar]]
+[[figures/Db_menu.png|center|700px|Explore toolbar]]
 
 There are four important buttons which are used for network exploration: expand node, expand node backwards, shrink node, shrink node backwards (see the screenshot above). To use the buttons, you need to select at least one node.
 
@@ -157,7 +157,7 @@ There are four important buttons which are used for network exploration: expand 
 <br style="clear: both" />
 
 ==Dynamic networks==
-[[File:db_dynamic.png|right|Pull for changes]]
+[[figures/Db_dynamic.png|right|Pull for changes]]
 When visualizing database networks, the data in the database might change over time. Cuttlefish can pull for changes in order to update the network with the new data, this is achieved using the three buttons highlighted with green in the screenshot to the right.
 
 When the first button is clicked, Cuttlefish starts pulling for changes periodically. To adjust how often Cuttlefish should check the database for changes, you can click on the Settings button. The second button is used to do a single update.
