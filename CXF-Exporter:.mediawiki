@@ -20,10 +20,15 @@ The Cxf format specifies different node and edge attributes such as color, size,
 
 
 [[figures/Gephi_cxf_menu.png|Exporting to graph file...]]
+
 Exporting to graph file...
+
 [[figures/Gephi_cxf_file.png|Saving to a file...]]
+
 Saving to a file...
+
 [[figures/Gephi_cxf_options.png|Export options]]
+
 Export options
 
 [[User documentation|Back to User documentation]]
