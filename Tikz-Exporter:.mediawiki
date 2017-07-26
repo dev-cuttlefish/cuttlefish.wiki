@@ -20,15 +20,15 @@ You can also adjust the folloing parameters:
 
 Exporting to Tikz:
 
-[[File:Gephi_tikz_menu.png|Exporting to graph file...]]
+[[figures/Gephi_tikz_menu.png|Exporting to graph file...]]
 
 Exporting to graph file...
 
-[[File:Gephi_tikz_file.png|Saving to a file...]]
+[[figures/Gephi_tikz_file.png|Saving to a file...]]
 
 Saving to a file...
 
-[[File:Gephi_tikz_options.png|Export options]]
+[[figures/Gephi_tikz_options.png|Export options]]
 
 Export options
 
