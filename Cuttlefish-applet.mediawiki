@@ -26,7 +26,7 @@ The Cuttlefish applet is a convenient way to interactively visualize a network o
 
 If you store the above code in a file and open it in a browse you should see something similar to the screenshot below:
 
-[[figures/cf_applet.png|left|500px|The main window of Cuttlefish]]
+[[figures/Cf_applet.png|left|500px|The main window of Cuttlefish]]
 <br style="clear: both" />
 
 
