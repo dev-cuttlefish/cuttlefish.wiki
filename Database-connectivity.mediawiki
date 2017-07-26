@@ -8,11 +8,11 @@ As a first step, you need to open the network that you would like to explore. Yo
 
 Cuttlefish can connect to an SQL database by means of Java's JDBC SQL driver.
 
-[[File:db_connect.png|right|Connecting to the database]]
+[[figures/db_connect.png|right|Connecting to the database]]
 
 To open a database network with Cuttlefish, you need to know how to connect to the SQL database. In the graphical interface, open the Network menu on the top and find the Database network button located in the Open sub-menu. A window will prompt you to connect to a database. You need to specify the url to the database (e.g. hostname.com), the database schema name, and the username/password of your database account. Click on the Connect button and if the connection is successful you should see something similar to the screenshot below.
 
-[[File:db_main.png|center|400px|Database network]]
+[[figures/db_main.png|center|400px|Database network]]
 <br style="clear: both" />
 
 At this point, you are connected to the database and Cuttlefish finds out which tables in the database can be interpreted as networks. These networks are listed in the drop down box of the database toolbar. To explore a network you need to select one of those networks. 
