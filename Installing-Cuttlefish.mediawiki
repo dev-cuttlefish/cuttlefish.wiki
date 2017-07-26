@@ -11,7 +11,7 @@ To run Cuttlefish, execute the jar file as follows:
 
 The above command will start up the graphical interface of Cuttlefish (see the screenshot below).
 
-[[File:Cuttlefish_main.png|left|500px|The main window of Cuttlefish]]
+[[File:figures/Cuttlefish_main.png|left|500px|The main window of Cuttlefish]]
 <br style="clear: both" />
 
 For more details please visit the [[Graphical interface]] tutorial.
