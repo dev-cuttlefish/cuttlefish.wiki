@@ -1,0 +1,23 @@
+===Technologies===
+
+[http://java.sun.com/javase/downloads/index.jsp Sun J2SE 6.0] - Platform independent runtime environment and developing language.
+
+[http://jung.sourceforge.net/ JUNG 2.0 beta] - Graph library
+
+[http://www.eclipse.org/ Eclipse] - Development environment
+
+===Output formats ===
+* [[Cuttlefish extended format (cxf)|Cuttlefish extended format]]
+* [http://www.tug.org/PSTricks/ PSTricks]: latex output format based in PostScript
+* [https://sourceforge.net/projects/pgf/ Tikz]: latex output format based in pgf and [http://altermundus.com/pages/graph.html tkz-graph]
+
+===Cuttlefish file format definitions===
+* [[Cuttlefish extended format (cxf)|Cuttlefish eXtended Format]]
+* [[Cuttlefish Evolution Format]]
+* [[Cuttlefish file format (cff)|Cuttlefish File format]]
+
+===Database connection===
+* [http://www.mysql.com/ Mysql] - DBMS compatible with cuttlefish
+===Other input formats===
+* [http://graphml.graphdrawing.org/ GraphML]: Does not support nested graphs.
+* [http://vlado.fmf.uni-lj.si/pub/networks/pajek/ Pajek:] See [[Pajek input limitations]].
