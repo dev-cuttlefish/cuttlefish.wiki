@@ -12,9 +12,7 @@ For users:
 
 * [[ARF Layout]]: Theoretical details about the ARF layout algorithm implemented in Cuttlefish
 
-* [[Wiki guidelines]]
-
-* [[People]]
+* [[People to contact]]
 
 For developers:
 
