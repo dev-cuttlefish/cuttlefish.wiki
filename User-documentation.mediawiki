@@ -19,12 +19,3 @@ Cuttlefish plugins for Gephi:
 * [[Tikz Exporter]]: Now you can export Gephi's network to Tikz as well.
 * [[ARF Layout]]: The ARF layout plugin for Gephi.
 
-=Documentation of third-party libraries=
-
-Cuttlefish is a framework that integrates various tools together. Find more information about the third-party libraries using the links below:
-
-* [http://cuttlefish.svn.sourceforge.net/viewvc/cuttlefish/doc/index.html CuttleFish JavaDoc]
-* [http://jung.sourceforge.net/site/apidocs/index.html JUNG2.0 documentation]
-* [http://www.grotto-networking.com/JUNG/JUNG2-Tutorial.pdf JUNG2.0 tutorial]
-* [http://www.ctan.org/tex-archive/graphics/pgf/base/doc/generic/pgf/pgfmanual.pdf Tikz and pgf manual]
-* [http://tug.org/PSTricks/main.cgi?file=doc/docs PSTricks documentation]
