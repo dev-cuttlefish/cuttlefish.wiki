@@ -20,6 +20,8 @@ For developers:
 
 * [[Cuttlefish 2.5 release notes]]
 
+* [[Cuttlefish 2.5 Build Information]]
+
 * [[Requested features and known bugs]]: A list of requested features and known problems in Cuttlefish.
 
 * [[Implementation details]]: Useful information for people working with the code.
