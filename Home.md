@@ -12,7 +12,7 @@ For users:
 
 * [[ARF Layout]]: Theoretical details about the ARF layout algorithm implemented in Cuttlefish
 
-* [[People to contact]]
+* People to contact: David Garcia Becerra (dgarcia -at- ethz.ch), Petar Tsankov (ptsankov -at- student.ethz.ch)
 
 For developers:
 
