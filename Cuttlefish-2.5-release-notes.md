@@ -96,37 +96,36 @@ are provided by the Gephi Toolkit, and this functionality does not exist there).
 
 List of supported layouts that can be used in a CEF:
 
-Name                    Abbreviation used in a CEF
-ARF                     arf
-Weighted ARF            weighted-arf
-KCore                   kcore
-Weighted KCore          weighted-kcore
-Fixed                   fixed
-Circle                  circle
-Fruchterman-Reingold    fruchterman-reingold
-Yifan Hu                yifanhu
-ForceAtlas 2            force-atlas
-Random                  random
+|Name                    |Abbreviation used in a CEF |
+|------------------------|---------------------------|
+|ARF                     |arf                        |                    
+|Weighted ARF            |weighted-arf               |                             
+|KCore                   |kcore                      |                      
+|Weighted KCore          |weighted-kcore             |                               
+|Fixed                   |fixed                      |                      
+|Circle                  |circle                     |                       
+|Fruchterman-Reingold    |fruchterman-reingold       |                                     
+|Yifan Hu                |yifanhu                    |                        
+|ForceAtlas 2            |force-atlas                |                            
+|Random                  |random                     |                       
 
 Not all layouts support the configuration of their parameters through a CEF file.
 The following list describes the layouts that support this, and the parameters
 that can be configured:
 
-arf, weighted-arf
-    keep_positions{boolean}     Does not randomize positions at the
-                                    layout initialization.
-    alpha{float}                Controls attraction between connected
-                                    nodes.
-    attraction{float}           Scales the attractive term (affects
-                                    both connected & unconnected nodes.
-    beta{float}                 Scales the repulsive force
-    delta{float}                Controls calculation precision
-                                    (smaller delta, higher precision)
-    force_cutoff{float}         The maximum force for a node.
-
-*   keep_centered{boolean}      Keeps the layout centered while it is
-                                    being computed
-*   sensitivity{int(>0)}        Controls how much slower the new layout will 
+arf, weighted-arf:
+* `keep_positions{boolean}`. Does not randomize positions at the
+  layout initialization.
+* `alpha{float}`. Controls attraction between connected odes.
+* `attraction{float}`. Scales the attractive term (affects
+  both connected & unconnected nodes.
+* `beta{float}`. Scales the repulsive force
+* `delta{float}`. Controls calculation precision
+  (smaller delta, higher precision)
+* `force_cutoff{float}`. The maximum force for a node.
+* `keep_centered{boolean}`. Keeps the layout centered while it is
+  being computed
+* `sensitivity{int(>0)}`.  Controls how much slower the new layout will 
                                     be computed, by scaling the updates to 
                                     the vertices' coordinates. A value of 1 
                                     will perform unscaled steps. Values greater 
