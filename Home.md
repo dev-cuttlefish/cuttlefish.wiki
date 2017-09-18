@@ -6,7 +6,7 @@ Cuttlefish is a project maintained by the Chair of Systems Design at ETH Zürich
 
 This wiki documents Cuttlefish and serves a plattform for discussion. Please note that this projects is still in its infancy. This wiki and the project will evolve.
 
-For users:
+## For users:
 
 * [[User documentation]]: Tutorials, instructions, and FAQs about how to install and use Cuttlefish.
 
@@ -14,7 +14,7 @@ For users:
 
 * People to contact: David Garcia Becerra (dgarcia -at- ethz.ch), Petar Tsankov (ptsankov -at- student.ethz.ch)
 
-For developers:
+## For developers:
 
 * [[Cuttlefish 2.5 release notes]]
 
