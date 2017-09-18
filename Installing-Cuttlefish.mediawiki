@@ -1,4 +1,4 @@
-Cuttlefish is distributed as a Java jar file, which includes all third-party libraries requrired by Cuttlefish. To install Cuttlefish, you need to  install java (version 6 or higher) on your machine: [http://www.java.com/en/download/index.jsp Download latest Java]
+Cuttlefish is distributed as a Java jar file, which includes all third-party libraries requrired by Cuttlefish. To install Cuttlefish, you need to  have java (version 6 or higher) installed on your machine: [http://www.java.com/en/download/index.jsp Download latest Java]
 
 To run the most recent version of Cuttlefish download `cuttlefish-bundle.zip` from the [https://github.com/dev-cuttlefish/cuttlefish/releases/tag/v2.5-beta release page] of version 2.5, extract the contents of the zip file and run `cuttlefish.jar` within the extracted cuttlefish-bundle folder using the command:
 <code>
