@@ -43,9 +43,9 @@ Once everything is installed, a general way to get an Encapsulated Post Script f
 
 <blockquote>    latex file.tex</blockquote>
 
- <blockquote>   dvips file.dvi</blockquote>
+<blockquote>   dvips file.dvi</blockquote>
 
-  <blockquote>  ps2epsi file.ps file.eps </blockquote>
+<blockquote>  ps2epsi file.ps file.eps </blockquote>
 
 
 If the eps creation does not work, you can generate a pdf with:
