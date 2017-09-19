@@ -13,7 +13,7 @@ Cuttlefish input/output:
 * [[Tikz HowTo|Compile the Tikz output of Cuttlefish.]]
 * [[Export to CMX]]
 
-Cuttlefish plugins for Gephi:
+Cuttlefish plugins for Gephi (Does not work with current Gephi versions):
 
 * [[CXF Exporter]]: This plugins allows you to export a Gephi network to the cxf file format.
 * [[Tikz Exporter]]: Now you can export Gephi's network to Tikz as well.
