@@ -19,7 +19,7 @@ To check your xkeyval version you need to look up
 And in one of the first non-comment lines you will find something like this:
  \ProvidesPackage{xkeyval}
  [2006/11/18 v2.5f package option processing (HA)]
-something greater that 2.5 in the version should work. If you don't have it installed or your version is too old, you can download a suitable one from the SVN folder doc/resources
+something greater that 2.5 in the version should work.
 
 ===3 tkz-graph===
 
