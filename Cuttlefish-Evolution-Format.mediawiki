@@ -35,7 +35,5 @@ There are six types of instructions to modify the state of the network. These ar
 * '''Frame options:''' to add a frame label, set the max number of optimization steps and a sleep time between optimization steps (e.g. if you want to have a slower transition between frames). Note that setting a maximum number of optimization steps and a timeout between optimization steps is currently supported only by the WeightedARF layout.
       options: label{name_of_label} sleepTime{sleep time in ms} maxUpdateSteps{number of steps}
 
-Example file of Cuttlefish Evolution format for the network [http://cuttlefish.svn.sourceforge.net/viewvc/cuttlefish/src/ch/ethz/sg/cuttlefish/examples/BA2.cxf BA2.cxf]:
-* [http://cuttlefish.svn.sourceforge.net/viewvc/cuttlefish/src/ch/ethz/sg/cuttlefish/examples/BA2.cef BA2.cef]
 
 [[User documentation|Back to User documentation]]
