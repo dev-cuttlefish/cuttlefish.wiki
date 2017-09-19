@@ -1,6 +1,6 @@
 ==Installing the Tikz Exporter plugin==
 
-To install the plugin you need to download the [http://sourceforge.net/projects/cuttlefish/files/gephi%20plugins/ch-ethz-sg-cuttlefish-tikz.nbm/download ch-ethz-sg-cuttlefish-tikz.nbm] from the source forge web page of Cuttlefish. Start Gephi and click on the 'Plugins' button located in the Tools menu on the top. Go to tab 'Downloaded plugins' and browse to the ch-ethz-sg-cuttlefish-tikz.nbm file which you just downloaded.
+To install the plugin you need to download the ch-ethz-sg-cuttlefish-tikz.nbm from https://github.com/dev-cuttlefish/cuttlefish/releases/tag/gephi-plugins. Start Gephi and click on the 'Plugins' button located in the Tools menu on the top. Go to tab 'Downloaded plugins' and browse to the ch-ethz-sg-cuttlefish-tikz.nbm file which you just downloaded.
 
 ==Using the Tikz Exporter plugin==
 
