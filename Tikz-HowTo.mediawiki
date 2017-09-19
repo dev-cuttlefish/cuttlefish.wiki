@@ -1,6 +1,6 @@
 To compile cuttlefish output in tikz:
 
-===1 Install pgf (version 2.0===
+===1 Install pgf (version 2.0)===
 For ubuntu users, the installation using the synaptics package manager is known to give certain errors. To install it manually:
 * Go to http://sourceforge.net/project/showfiles.php?group_id=142562 and download pgf-2.00 (eg to your desktop)
 * If there is any, remove older versions of pgf:
